@@ -1,8 +1,4 @@
-## 👋 Hello, World!
 
-- 📚 I'm a computer scientist student from Universidade Federal de Pernambuco
-- 🔍 Interest in infrastructure automation, machine learning, cloud computing and software engineering
-- ☁️  AWS Cloud Practitioner Certified 
 
 <div>
   <a href="https://github.com/gabriel-pimentel">
